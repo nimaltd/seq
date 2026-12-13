@@ -1,7 +1,7 @@
 cmake_minimum_required(VERSION 3.16)
 
+# The version is written once, in libnima.yml, so there is none here.
 project(seq
-    VERSION     2.1.0
     LANGUAGES   C
     DESCRIPTION "Non blocking state sequencer and interrupt task queue for STM32"
     HOMEPAGE_URL "https://github.com/nimaltd/seq")

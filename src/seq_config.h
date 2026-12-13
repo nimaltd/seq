@@ -1,7 +1,6 @@
 /**
  * @file        seq_config.h
  * @brief       Build time configuration for the seq library.
- * @version     2.1.0
  *
  * @author      Nima Askari (NimaLTD)
  * @website     https://nimaltd.com

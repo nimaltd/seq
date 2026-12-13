@@ -1,9 +1,12 @@
 # Read by libNIMA. See https://github.com/nimaltd/libNIMA
 #
-# There is no version here. libNIMA reads it from the @version tag in
-# seq.h, so the source files are the only place it is written.
+# The version is written here only. libNIMA makes src/seq_version.h from it on
+# every install. The copy in the repository is for those who use the code without
+# libNIMA, and --lint says when the two differ.
 
 name: seq
+version: 2.1.0
+version_header: src/seq_version.h
 description: Non blocking state sequencer and interrupt task queue for STM32
 repository: https://github.com/nimaltd/seq
 license: Apache-2.0
@@ -23,7 +26,7 @@ provides: []
 
 # What the project has to offer before this library works.
 requires:
-  libnima: 1.0.0       # the oldest libNIMA that reads this file
+  libnima: 1.5.0       # the oldest libNIMA that reads this file
   libraries: []       # other NimaLTD libraries, by name
   peripherals: []     # no peripheral of its own
 

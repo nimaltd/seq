@@ -28,7 +28,7 @@ It is around 100 lines of actual code, it needs no RTOS, and it works on any STM
 ## 📁 Layout
 
 ```
-src/    seq.h, seq.c, seq_config.h
+src/    seq.h, seq.c, seq_config.h, seq_version.h
 test/   host unit tests, run on a PC
 ```
 
@@ -36,6 +36,9 @@ Installed into a project, the code keeps its `src/` folder, with your `seq_confi
 beside `seq.h`, and the README, changelog and licence files around it. There is no
 `test/`: the section below about the tests refers to this repository, not to an
 installed copy.
+
+`seq_version.h` is for code that needs to know the version:
+`#if SEQ_VERSION >= SEQ_VERSION_OF(2, 1, 0)`, or `SEQ_VERSION_STRING` to print it.
 
 ---
 
@@ -73,7 +76,7 @@ libnima nimaltd/seq --ref v2.0.0
 
 ### Or copy the files in by hand
 
-1. Copy `src/seq.h` into your project's `Core/Inc`
+1. Copy `src/seq.h` and `src/seq_version.h` into your project's `Core/Inc`
 2. Copy `src/seq.c` into your project's `Core/Src`
 3. Copy `src/seq_config.h` into `Core/Inc`
 

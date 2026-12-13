@@ -23,6 +23,12 @@ and this project follows [Semantic Versioning](https://semver.org/spec/v2.0.0.ht
 - The file stm32-installer reads is `installer.yml`, no longer `library.yml`.
   Needs stm32-installer 1.9.0 or newer, the first that reads it.
 
+### Added
+
+- `seq_version.h`, with `SEQ_VERSION` for `#if` and `SEQ_VERSION_STRING` to print.
+  The version is written once, in `libnima.yml`, and the files carry no
+  `@version` line.
+
 ## [2.0.1] - 2026-09-28
 
 ### Changed

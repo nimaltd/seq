@@ -1,7 +1,6 @@
 /**
  * @file        seq.c
  * @brief       Non blocking state sequencer and interrupt task queue for STM32.
- * @version     2.1.0
  *
  * @author      Nima Askari (NimaLTD)
  * @website     https://nimaltd.com

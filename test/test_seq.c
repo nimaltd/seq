@@ -1,7 +1,6 @@
 /**
  * @file        test_seq.c
  * @brief       Host unit tests for the seq library, built on Unity.
- * @version     2.1.0
  *
  * @author      Nima Askari (NimaLTD)
  * @website     https://nimaltd.com
