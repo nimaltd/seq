@@ -22,6 +22,11 @@ and this project follows [Semantic Versioning](https://semver.org/spec/v2.0.0.ht
   what is between its `USER CODE` lines, so a fix to the file reaches you too.
 - The file stm32-installer reads is `installer.yml`, no longer `library.yml`.
   Needs stm32-installer 1.9.0 or newer, the first that reads it.
+- **The `CMakeLists.txt` at the top is for your project only**, an INTERFACE
+  target like the one libnima writes, so `add_subdirectory()` and one
+  `target_link_libraries()` are enough. Delete the
+  `target_link_libraries(seq PRIVATE stm32cubemx)` line the README asked for
+  before. The host tests moved to a CMake project of their own, in `test/`.
 
 ### Added
 

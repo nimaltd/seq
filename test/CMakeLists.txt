@@ -1,3 +1,18 @@
+# The host tests, a CMake project of their own: python test/run_tests.py builds
+# and runs them. The CMakeLists.txt at the top of the repository is the one for
+# your application, and has nothing of the tests.
+cmake_minimum_required(VERSION 3.16)
+project(seq_tests LANGUAGES C)
+enable_testing()
+
+# seq as the tests build it. The stub main.h stands in for your project's.
+add_library(seq STATIC ../src/seq.c)
+target_include_directories(seq PUBLIC
+    ${CMAKE_CURRENT_SOURCE_DIR}/../src)
+target_include_directories(seq PRIVATE
+    ${CMAKE_CURRENT_SOURCE_DIR}/stub)
+target_compile_features(seq PUBLIC c_std_11)
+
 # Unity is vendored in test/unity. It is third party code, so it is built as its
 # own target and is deliberately left out of this project's -Werror.
 add_library(unity STATIC unity/unity.c)
