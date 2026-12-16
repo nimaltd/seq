@@ -8,7 +8,7 @@ name: seq
 version: 2.1.0
 version_header: src/seq_version.h
 description: Non blocking state sequencer and interrupt task queue for STM32
-repository: https://github.com/nimaltd/seq
+repository: https://github.com/nimaltd/sequencer
 license: Apache-2.0
 
 # The projects it is installed into: STM32, made by CubeMX.

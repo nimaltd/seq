@@ -1,7 +1,7 @@
 # 🌀 seq
 
-[![CI](https://github.com/nimaltd/seq/actions/workflows/ci.yml/badge.svg)](https://github.com/nimaltd/seq/actions/workflows/ci.yml)
-[![Stars](https://img.shields.io/github/stars/nimaltd/seq?style=social)](https://github.com/nimaltd/seq)
+[![CI](https://github.com/nimaltd/sequencer/actions/workflows/ci.yml/badge.svg)](https://github.com/nimaltd/sequencer/actions/workflows/ci.yml)
+[![Stars](https://img.shields.io/github/stars/nimaltd/sequencer?style=social)](https://github.com/nimaltd/sequencer)
 [![License](https://img.shields.io/badge/license-Apache--2.0-blue)](LICENSE.md)
 
 A small non blocking state sequencer with a built in task queue, written in C for STM32.
@@ -51,15 +51,15 @@ Get it once per machine from [its releases page](https://github.com/nimaltd/libN
 Then, from the root of your STM32 project:
 
 ```bash
-libnima nimaltd/seq
+libnima nimaltd/sequencer
 ```
 
 ### From a downloaded zip
 
-Downloaded this repository with **Code**, **Download ZIP**? Give libNIMA the zip in place of `nimaltd/seq`, with no need to unpack it:
+Downloaded this repository with **Code**, **Download ZIP**? Give libNIMA the zip in place of `nimaltd/sequencer`, with no need to unpack it:
 
 ```bash
-libnima D:/Downloads/seq-main.zip
+libnima D:/Downloads/sequencer-main.zip
 ```
 
 Only the files the library needs are copied into your project, and the zip is left alone. An unpacked folder works the same way. [libNIMA's README](https://github.com/nimaltd/libNIMA#using-it) has every option, and how to install on a machine with no internet at all.
@@ -71,7 +71,7 @@ Run the same command again. Every file is replaced, and your settings in `seq_co
 By default you get the newest code on `main`. To hold a project on one release, add `--ref` with a tag, a branch or a commit:
 
 ```bash
-libnima nimaltd/seq --ref v2.0.0
+libnima nimaltd/sequencer --ref v2.0.0
 ```
 
 ### Or copy the files in by hand
